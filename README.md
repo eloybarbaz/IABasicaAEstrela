@@ -1,29 +1,9 @@
-# Descrición
+# IABasicaA*
 
-Emprega este arquivo para describir os cambios do teu proxecto.
+Modificaciones añadidas al proyecto IABasicaA*
 
-Utiliza o formato en markdown coas marcas básicas que aparcen no seguinte exemplo:
+## Descripción
+Para este ejercicio hemos modificado la posición de la cámara a una vista más cercana al laberinto generado para poder ver mejor la ejecución.
 
-# Título principal
-## Subtítulo
+Tambien hemos modificados los valores width y depth de la clase Maze por un valor de 15 para generar un laberinto mas pequeño.
 
-Texto normal con **negriña** e *cursiva*.
-
-- Lista 1
-- Lista 2
-
-[Ligazón](https://exemplo.com)
-
-
-```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
-{
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
-}
-
-```
